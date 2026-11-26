@@ -1,0 +1,86 @@
+{
+ "models_by_year": {
+  "2022": 100326,
+  "2023": 317751,
+  "2024": 738863,
+  "2025": 1095461,
+  "2026": 1019320
+ },
+ "derivatives_by_year": {
+  "2022": 747,
+  "2023": 34089,
+  "2024": 283391,
+  "2025": 303914,
+  "2026": 328327
+ },
+ "derivative_share_by_year": {
+  "2022": 0.007,
+  "2023": 0.107,
+  "2024": 0.384,
+  "2025": 0.277,
+  "2026": 0.322
+ },
+ "deepest": [
+  {
+   "id": "jaspionjader/bh-64",
+   "depth": 151,
+   "root": "Hastagaras/Halu-OAS-8B-Llama3"
+  },
+  {
+   "id": "jaspionjader/bh-63",
+   "depth": 150,
+   "root": "theo77186/Llama-3-8B-Instruct-norefusal"
+  },
+  {
+   "id": "mergekit-community/aka-test",
+   "depth": 149,
+   "root": "Joseph717171/Llama-3.1-SuperNova-8B-Lite_TIES_with_Base"
+  },
+  {
+   "id": "jaspionjader/bh-62",
+   "depth": 148,
+   "root": "DavidAU/L3.1-RP-Hero-Dirty_Harry-8B"
+  },
+  {
+   "id": "MrDevolver/Kosmos-EVAA-immersive-mix-v45.1-8B-Q6_K-GGUF",
+   "depth": 147,
+   "root": "ChaoticNeutrals/Domain-Fusion-L3-8B"
+  }
+ ],
+ "depth_hist": {
+  "1": 622540,
+  "2": 198785,
+  "3": 81930,
+  "4": 17959,
+  "5": 14606,
+  "6": 2742,
+  "7": 1836,
+  "8": 1642,
+  "9": 862,
+  "10": 7566
+ },
+ "edges_by_relation": {
+  "finetune": 379731,
+  "adapter": 347792,
+  "quantized": 209254,
+  "merge": 49266,
+  "unspecified": 902
+ },
+ "children_with_multiple_parents": 18017,
+ "roots_in_listing_share": 0.9689867049825189,
+ "qwen_rooted_share_2024": 0.28584165248694116,
+ "qwen_rooted_share_2025": 0.21794973640726056,
+ "qwen_rooted_share_2026": 0.37179818697010397,
+ "qwen_rooted_download_share_30d": 0.3513674624818894,
+ "pipeline_of_derivatives": {
+  "text-generation": 0.419,
+  "text-to-image": 0.158,
+  "text-classification": 0.1,
+  "image-text-to-text": 0.064,
+  "automatic-speech-recognition": 0.041,
+  "image-classification": 0.028,
+  "token-classification": 0.028,
+  "sentence-similarity": 0.025
+ },
+ "library_gguf_share_of_derivatives": 0.0077245343921689925
+}

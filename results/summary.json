@@ -1,0 +1,242 @@
+{
+ "models": 3271721,
+ "derivatives": 950468,
+ "derivative_share": 0.29051010156428375,
+ "max_depth": 151,
+ "depth_quantiles": {
+  "0.5": 1.0,
+  "0.9": 3.0,
+  "0.99": 8.0
+ },
+ "roots_with_derivatives": 47750,
+ "derivative_weight_attributed": 0.8836403382026096,
+ "attribution_by_rule": {
+  "declared": 0.7964,
+  "name-rule": 0.0872,
+  "unattributed": 0.1164
+ },
+ "top_org_share": {
+  "1": 0.28259247373633656,
+  "3": 0.5495891737667833,
+  "5": 0.6402943509368443,
+  "10": 0.766561254017752,
+  "20": 0.8191227355621692
+ },
+ "gini_organisations": 0.9749797486593517,
+ "top_root_models": {
+  "black-forest-labs/FLUX.1-dev": 43683.80952380953,
+  "Qwen/Qwen1.5-0.5B": 32560.0,
+  "Qwen/Qwen1.5-1.8B": 30654.5,
+  "google/gemma-2b": 24107.583333333332,
+  "Qwen/Qwen2.5-7B": 23043.98843101343,
+  "meta-llama/Llama-3.1-8B": 20057.255142045273,
+  "distilbert/distilbert-base-uncased": 13810.5,
+  "Qwen/Qwen2.5-1.5B": 11616.660714285714,
+  "stabilityai/stable-diffusion-xl-base-1.0": 11589.083333333334,
+  "Qwen/Qwen3-4B-Instruct-2507": 11376.416666666666,
+  "HuggingFaceTB/SmolLM2-360M": 10232.0,
+  "Qwen/Qwen3-8B-Base": 10176.166666666666,
+  "Qwen/Qwen2.5-0.5B": 10122.833333333334,
+  "mistralai/Mistral-7B-v0.1": 9926.630926066982,
+  "google/gemma-7b": 9855.291666666666
+ },
+ "country_share_all_time": {
+  "US": 0.4166,
+  "CN": 0.3166,
+  "unattributed": 0.1164,
+  "DE": 0.0558,
+  "FR": 0.0429,
+  "GB": 0.0168,
+  "FI": 0.0077,
+  "SG": 0.0065,
+  "LB": 0.0046,
+  "KR": 0.0034,
+  "AE": 0.0029,
+  "JP": 0.0028,
+  "CA": 0.0021,
+  "VN": 0.002,
+  "IL": 0.0012,
+  "IN": 0.0006,
+  "CH": 0.0005,
+  "PT": 0.0003,
+  "XX": 0.0003,
+  "PL": 0.0001
+ },
+ "country_share_downloads_30d": {
+  "CN": 0.4898,
+  "US": 0.2346,
+  "DE": 0.1526,
+  "unattributed": 0.099,
+  "FR": 0.0118,
+  "GB": 0.0038,
+  "IL": 0.0036,
+  "CA": 0.0013,
+  "KR": 0.0012,
+  "JP": 0.0011,
+  "FI": 0.0003,
+  "SG": 0.0002,
+  "AE": 0.0002,
+  "CH": 0.0001,
+  "LB": 0.0001,
+  "PT": 0.0001,
+  "XX": 0.0,
+  "IN": 0.0,
+  "VN": 0.0,
+  "PL": 0.0
+ },
+ "first_month_CN_above_US": "2024-08",
+ "months_CN_above_US_since": 8,
+ "CN_US_share_by_year": {
+  "2022": {
+   "CN": 0.018741633199464525,
+   "US": 0.7764390896921017
+  },
+  "2023": {
+   "CN": 0.014579483117721259,
+   "US": 0.6019537094077269
+  },
+  "2024": {
+   "CN": 0.30026666708077293,
+   "US": 0.4345998402403311
+  },
+  "2025": {
+   "CN": 0.254303732299223,
+   "US": 0.4329081642344854
+  },
+  "2026": {
+   "CN": 0.42053368460319457,
+   "US": 0.3659118552766233
+  }
+ },
+ "uploaders_by_year_country": {
+  "2022": {
+   "US": 232,
+   "CN": 3,
+   "DE": 9,
+   "FR": 2
+  },
+  "2023": {
+   "US": 7029,
+   "CN": 139,
+   "DE": 310,
+   "FR": 858
+  },
+  "2024": {
+   "US": 24054,
+   "CN": 2884,
+   "DE": 5395,
+   "FR": 4104
+  },
+  "2025": {
+   "US": 29496,
+   "CN": 15404,
+   "DE": 7124,
+   "FR": 3107
+  },
+  "2026": {
+   "US": 31416,
+   "CN": 34931,
+   "DE": 2296,
+   "FR": 2425
+  }
+ },
+ "uploader_accounts": 159960,
+ "top10_uploaders_share_of_derivatives": 0.13442956522471036,
+ "top100_uploaders_share_of_derivatives": 0.2864220573443819,
+ "capped_share_by_year": {
+  "2022": {
+   "US": 0.9238,
+   "CN": 0.0227
+  },
+  "2023": {
+   "US": 0.7347,
+   "CN": 0.0188
+  },
+  "2024": {
+   "US": 0.6063,
+   "CN": 0.106
+  },
+  "2025": {
+   "US": 0.5055,
+   "CN": 0.2802
+  },
+  "2026": {
+   "US": 0.4185,
+   "CN": 0.4956
+  }
+ },
+ "relation_by_country": {
+  "US": {
+   "adapter": 0.296,
+   "finetune": 0.507,
+   "merge": 0.014,
+   "quantized": 0.183,
+   "unspecified": 0.0
+  },
+  "CN": {
+   "adapter": 0.445,
+   "finetune": 0.317,
+   "merge": 0.009,
+   "quantized": 0.228,
+   "unspecified": 0.0
+  },
+  "FR": {
+   "adapter": 0.336,
+   "finetune": 0.293,
+   "merge": 0.047,
+   "quantized": 0.321,
+   "unspecified": 0.003
+  },
+  "DE": {
+   "adapter": 0.852,
+   "finetune": 0.124,
+   "merge": 0.0,
+   "quantized": 0.023,
+   "unspecified": 0.0
+  },
+  "GB": {
+   "adapter": 0.818,
+   "finetune": 0.153,
+   "merge": 0.004,
+   "quantized": 0.025,
+   "unspecified": 0.0
+  }
+ },
+ "restrictive_root_children": 364695.92689129134,
+ "restrictive_root_children_relabelled_permissive": 0.13879328280734096,
+ "restrictive_root_children_no_licence": 0.44671802507624386,
+ "relabelled_downloads_30d": 24441841.09839977,
+ "relabel_llama3": {
+  "children": 20102.311516243506,
+  "permissive": 0.3828996416756977
+ },
+ "relabel_llama3.1": {
+  "children": 27080.383345832113,
+  "permissive": 0.2991991291045655
+ },
+ "relabel_llama3.2": {
+  "children": 19812.675081136615,
+  "permissive": 0.29780524979994294
+ },
+ "relabel_llama2": {
+  "children": 12202.111226446892,
+  "permissive": 0.09386218316543746
+ },
+ "relabel_gemma": {
+  "children": 69363.51126926072,
+  "permissive": 0.16062205786246472
+ },
+ "relabel_other": {
+  "children": 170646.12528754398,
+  "permissive": 0.07270427263109475
+ },
+ "undeclared_family_named_models": 424002,
+ "undeclared_share_of_family_named": 0.3850597520917092,
+ "undeclared_downloads_30d": 188429717,
+ "hub_downloads_30d": 2740310933,
+ "derivative_downloads_30d_share": 0.44326431368509234,
+ "crawl_window": {
+  "first_created": "2022-03-02 23:29:04+00:00",
+  "last_created": "2026-11-26 18:50:27+00:00"
+ }
+}

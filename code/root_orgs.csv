@@ -1,0 +1,109 @@
+﻿author,organisation,country,kind
+Qwen,Alibaba Cloud (Qwen team),CN,company
+Alibaba-NLP,Alibaba Group (Tongyi Lab),CN,company
+Tongyi-MAI,Alibaba Group (Tongyi Lab),CN,company
+Wan-AI,Alibaba Group (Wan team),CN,company
+google,Google,US,company
+google-bert,Google (BERT checkpoints),US,company
+google-t5,Google (T5 checkpoints),US,company
+meta-llama,Meta,US,company
+facebook,Meta,US,company
+FacebookAI,Meta,US,company
+codellama,Meta,US,company
+black-forest-labs,Black Forest Labs,DE,company
+mistralai,Mistral AI,FR,company
+microsoft,Microsoft,US,company
+intfloat,Microsoft Research (E5),US,company
+openai,OpenAI,US,company
+openai-community,OpenAI (GPT-2 checkpoints),US,company
+distilbert,Hugging Face,US,company
+HuggingFaceTB,Hugging Face,US,company
+timm,Hugging Face (timm),US,company
+llava-hf,Hugging Face (LLaVA ports),US,company
+stabilityai,Stability AI,GB,company
+deepseek-ai,DeepSeek,CN,company
+nvidia,NVIDIA,US,company
+Helsinki-NLP,University of Helsinki,FI,academia
+NousResearch,Nous Research,US,company
+LiquidAI,Liquid AI,US,company
+aubmindlab,American University of Beirut,LB,academia
+allenai,Allen Institute for AI,US,nonprofit
+EleutherAI,EleutherAI,US,nonprofit
+TinyLlama,TinyLlama project (SUTD),SG,academia
+runwayml,Runway,US,company
+stable-diffusion-v1-5,Runway / Stability (SD 1.5 mirror),US,company
+CompVis,LMU Munich (CompVis),DE,academia
+ibm-granite,IBM,US,company
+krea,Krea AI,US,company
+BAAI,Beijing Academy of Artificial Intelligence,CN,nonprofit
+zai-org,Zhipu AI (Z.ai),CN,company
+THUDM,Tsinghua University / Zhipu AI,CN,academia
+goldfish-models,UC San Diego (Goldfish),US,academia
+answerdotai,Answer.AI,US,company
+togethercomputer,Together AI,US,company
+sentence-transformers,UKP Lab TU Darmstadt / Hugging Face,DE,academia
+nreimers,UKP Lab TU Darmstadt,DE,academia
+CohereLabs,Cohere,CA,company
+CohereForAI,Cohere,CA,company
+tiiuae,Technology Innovation Institute,AE,government
+openbmb,OpenBMB (Tsinghua / ModelBest),CN,academia
+MiniMaxAI,MiniMax,CN,company
+jhu-clsp,Johns Hopkins University,US,academia
+llm-jp,LLM-jp (NII),JP,academia
+vinai,VinAI,VN,company
+dbmdz,Bavarian State Library (MDZ),DE,government
+tencent,Tencent,CN,company
+Lightricks,Lightricks,IL,company
+Salesforce,Salesforce,US,company
+01-ai,01.AI,CN,company
+MCG-NJU,Nanjing University (MCG),CN,academia
+klue,KLUE benchmark consortium,KR,academia
+bigscience,BigScience workshop (Hugging Face-led),FR,consortium
+bigcode,BigCode (Hugging Face / ServiceNow),US,consortium
+Ultralytics,Ultralytics,US,company
+upstage,Upstage,KR,company
+thinkingmachines,Thinking Machines Lab,US,company
+lmsys,LMSYS (UC Berkeley),US,academia
+LGAI-EXAONE,LG AI Research,KR,company
+inclusionAI,Ant Group (inclusionAI),CN,company
+moonshotai,Moonshot AI,CN,company
+VietAI,VietAI,VN,nonprofit
+apple,Apple,US,company
+amazon,Amazon,US,company
+xai-org,xAI,US,company
+baidu,Baidu,CN,company
+internlm,Shanghai AI Laboratory,CN,academia
+OpenGVLab,Shanghai AI Laboratory,CN,academia
+rednote-hilab,Xiaohongshu (RedNote),CN,company
+XiaomiMiMo,Xiaomi,CN,company
+ByteDance-Seed,ByteDance,CN,company
+ByteDance,ByteDance,CN,company
+stepfun-ai,StepFun,CN,company
+swiss-ai,Swiss AI Initiative (ETH Zurich / EPFL),CH,academia
+utter-project,UTTER project (EU),PT,academia
+allegro,Allegro,PL,company
+sdadas,Polish NLP (individual researcher),PL,individual
+hfl,HIT-iFLYTEK joint lab,CN,academia
+cl-tohoku,Tohoku University,JP,academia
+rinna,rinna,JP,company
+sbintuitions,SB Intuitions (SoftBank),JP,company
+elyza,ELYZA,JP,company
+cyberagent,CyberAgent,JP,company
+pfnet,Preferred Networks,JP,company
+naver,NAVER,KR,company
+naver-hyperclovax,NAVER,KR,company
+kakaocorp,Kakao,KR,company
+ai4bharat,AI4Bharat (IIT Madras),IN,academia
+sarvamai,Sarvam AI,IN,company
+CohereForAI,Cohere,CA,company
+openchat,OpenChat (Tsinghua),CN,academia
+WizardLMTeam,WizardLM team,CN,company
+Intel,Intel,US,company
+databricks,Databricks,US,company
+mosaicml,MosaicML (Databricks),US,company
+cerebras,Cerebras,US,company
+Snowflake,Snowflake,US,company
+ServiceNow-AI,ServiceNow,US,company
+IDEA-CCNL,IDEA Research,CN,academia
+SG161222,individual model author,XX,individual
+lllyasviel,individual researcher (ControlNet),XX,individual

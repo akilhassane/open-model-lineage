@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the preprint."
+title: "Open model lineage: who seeds open AI? (Hugging Face Hub census, November 2026)"
+authors:
+  - family-names: Hassane
+    given-names: Akil
+    affiliation: "Independent researcher, Maputo, Mozambique"
+version: "1.0"
+date-released: 2026-11-26
+license: CC-BY-4.0
+repository-code: "https://github.com/akilhassane/open-model-lineage"
+preferred-citation:
+  type: article
+  title: "Who Seeds Open AI? A Census of 3.27 Million Hugging Face Models Shows the Ecosystem Moving from US to Chinese Roots"
+  authors:
+    - family-names: Hassane
+      given-names: Akil
+  year: 2026
+  doi: "10.5281/zenodo.24570374"
+  publisher:
+    name: Zenodo
